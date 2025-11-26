@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Sentinels - AI Traffic Control",
+  "description": "An advanced AI-powered traffic management dashboard featuring real-time simulation, predictive analytics via Gemini, and emergency response protocols.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
